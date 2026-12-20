@@ -1,0 +1,45 @@
+# AgentForge.JT
+
+**A Python AI agent that reads job posts and helps you apply, built one part at a time.**
+
+AgentForge.JT is a step-by-step project series from [JT Dev](https://jayanttripathy.com). We build a real AI agent in Python with the [OpenAI Agents SDK](https://github.com/openai/openai-agents-python): it fetches a job posting, reads your resume, gives you a skills-gap report and drafts a tailored cover letter.
+
+> The agent never applies, emails or submits anything on its own. It reads and drafts. You decide what to send.
+
+## The series
+
+| Part | Topic | Folder | Blog post |
+|---|---|---|---|
+| 01 | What is an AI agent & why it matters | [`part-01`](part-01) | [Read Part 1](https://jayanttripathy.com/what-is-an-ai-agent-python/) |
+| 02 | Your first AI agent in Python (30 lines) | `part-02` | Coming soon |
+| 03 | Giving the agent tools | `part-03` | Coming soon |
+| 04 | Structured output with Pydantic | `part-04` | Coming soon |
+| 05 | Guardrails & memory | `part-05` | Coming soon |
+| 06 | Run it free with a local model & add a UI | `part-06` | Coming soon |
+
+Each `part-XX` folder holds the **complete, working code up to that part**, so you can start from any part:
+
+```bash
+git clone https://github.com/JayantTripathy/AgentForge.JT
+cd AgentForge.JT/part-02
+```
+
+## What you need
+
+- Python 3.10 or newer (3.12 or 3.13 recommended)
+- An OpenAI API key (from Part 2), or [Ollama](https://ollama.com) for a free local model (Part 6)
+- Your resume as a PDF, or the sample resume included in the repo
+
+## Tech stack
+
+Python · OpenAI Agents SDK · Pydantic · Ollama · Streamlit
+
+## Follow along
+
+- Project page: https://jayanttripathy.com/my-project/
+- YouTube: JT Dev
+- Blog: https://jayanttripathy.com
+
+## License
+
+MIT, see [LICENSE](LICENSE).
