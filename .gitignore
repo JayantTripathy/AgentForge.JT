@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Secrets: never commit your API key
+.env
+*.env
+!.env.example
+
+# Agent output and personal files
+output/
+memory.db
+*.sqlite
+my_resume.pdf
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
