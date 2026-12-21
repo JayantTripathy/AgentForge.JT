@@ -11,7 +11,7 @@ AgentForge.JT is a step-by-step project series from [JT Dev](https://jayanttripa
 | Part | Topic | Folder | Blog post |
 |---|---|---|---|
 | 01 | What is an AI agent & why it matters | [`part-01`](part-01) | [Read Part 1](https://jayanttripathy.com/what-is-an-ai-agent-python/) |
-| 02 | Your first AI agent in Python (30 lines) | `part-02` | Coming soon |
+| 02 | Your first AI agent in Python (OpenAI or free with Ollama) | [`part-02`](part-02) | [Read Part 2](https://jayanttripathy.com/first-ai-agent-python-openai-agents-sdk/) |
 | 03 | Giving the agent tools | `part-03` | Coming soon |
 | 04 | Structured output with Pydantic | `part-04` | Coming soon |
 | 05 | Guardrails & memory | `part-05` | Coming soon |
@@ -27,7 +27,7 @@ cd AgentForge.JT/part-02
 ## What you need
 
 - Python 3.10 or newer (3.12 or 3.13 recommended)
-- An OpenAI API key (from Part 2), or [Ollama](https://ollama.com) for a free local model (Part 6)
+- An OpenAI API key, or [Ollama](https://ollama.com) for a free local model (both work from Part 2)
 - Your resume as a PDF, or the sample resume included in the repo
 
 ## Tech stack
