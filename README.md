@@ -13,7 +13,7 @@ AgentForge.JT is a step-by-step project series from [JT Dev](https://jayanttripa
 | 01 | What is an AI agent & why it matters | [`part-01`](part-01) | [Read Part 1](https://jayanttripathy.com/what-is-an-ai-agent-python/) |
 | 02 | Your first AI agent in Python (OpenAI or free with Ollama) | [`part-02`](part-02) | [Read Part 2](https://jayanttripathy.com/first-ai-agent-python-openai-agents-sdk/) |
 | 03 | Giving the agent tools (fetch a job, read your resume PDF, save a report) | [`part-03`](part-03) | [Read Part 3](https://jayanttripathy.com/ai-agent-tools-python-openai-agents-sdk/) |
-| 04 | Structured output with Pydantic | `part-04` | Coming soon |
+| 04 | Structured output with Pydantic (typed JobMatch, proof checked in code, cover letter) | [`part-04`](part-04) | [Read Part 4](https://jayanttripathy.com/structured-output-python-ai-agent-pydantic/) |
 | 05 | Guardrails & memory | `part-05` | Coming soon |
 | 06 | Run it free with a local model & add a UI | `part-06` | Coming soon |
 

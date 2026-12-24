@@ -1,0 +1,24 @@
+Junior Python Backend Developer (Remote, India)
+
+Northwind Labs is a small product team building a booking platform for clinics.
+We are looking for a junior backend developer who enjoys clean, tested code.
+
+What you will do
+- Build and maintain REST APIs with Python and FastAPI
+- Write SQL queries and migrations for PostgreSQL
+- Package services with Docker and deploy them to AWS
+- Write unit tests with pytest and review pull requests on GitHub
+
+What we are looking for
+- 1-2 years of Python experience (internships count)
+- Good understanding of HTTP and REST
+- Basic SQL; PostgreSQL is a plus
+- Familiarity with Git and GitHub
+- Bonus: Docker, AWS, or any CI/CD tool
+
+Why join us
+- Small team, real ownership from week one
+- Mentoring from senior engineers
+- Flexible hours and a yearly learning budget
+
+(This is a sample job posting created for the AgentForge.JT tutorial.)
