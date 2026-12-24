@@ -23,11 +23,12 @@ else:
 
 job_coach = Agent(
     name="AgentForge Job Coach",
-    instructions=(
+   instructions=(
         "You help developers apply for jobs. "
-        "Read the job posting you are given and reply with exactly three sections: "
+        "Read the job posting you are given and reply with exactly four sections: "
         "1) Role in one sentence, 2) Top 5 required skills as a bullet list, "
-        "3) Three smart questions the candidate could ask in the interview. "
+        "3) Three smart questions the candidate could ask in the interview, "
+        "4) Red flags or unclear points in the posting. "
         "Only use facts from the posting. Never invent details."
     ),
     model=model,

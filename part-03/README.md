@@ -10,6 +10,8 @@ Blog post: https://jayanttripathy.com/ai-agent-tools-python-openai-agents-sdk/
 |---|---|
 | `agent.py` | The agent, its instructions and the run |
 | `tools.py` | The three tools: `fetch_job_post`, `read_resume`, `save_file` |
+| `local_model.py` | Runs the agent free on Ollama, with two small fixes for small local models |
+| `step_log.py` | Prints a timed line for every step, so you can see what the agent is doing |
 | `sample_job.txt` | A sample job posting (fictional) |
 | `sample_resume.pdf` | A sample resume (fictional person) |
 
@@ -23,7 +25,7 @@ python -m venv .venv
 pip install -r requirements.txt
 copy .env.example .env      # macOS/Linux: cp .env.example .env
 # open .env and EITHER paste your OpenAI API key
-# OR set USE_OLLAMA=true after: ollama pull qwen3:4b
+# OR set USE_OLLAMA=true after: ollama pull llama3.2:3b  (best on a laptop without a GPU)
 python agent.py
 ```
 

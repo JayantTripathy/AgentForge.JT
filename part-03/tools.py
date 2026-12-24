@@ -47,7 +47,7 @@ def fetch_job_post(source: str) -> str:
     """Get the text of a job posting.
 
     Args:
-        source: A web address starting with http(s), or a text file in the project folder such as sample_job.txt.
+        source: The exact file name or web address the user gave, such as sample_job.txt.
     """
     if source.startswith(("http://", "https://")):
         request = Request(source, headers={"User-Agent": "Mozilla/5.0 (AgentForge.JT tutorial)"})
@@ -90,6 +90,9 @@ def save_file(file_name: str, content: str) -> str:
         file_name: A short file name such as job-match.md.
         content: The full Markdown text to save.
     """
+    # Small models sometimes save only the headings. Tell them, so they can try again.
+    if not any(line.strip() and not line.lstrip().startswith("#") for line in content.splitlines()):
+        return "Error: the report has no text under its headings. Read the job and resume first, then save the full report."
     name = Path(file_name).name or "job-match.md"  # drops any folder part
     if not name.endswith(".md"):
         name += ".md"
