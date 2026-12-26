@@ -15,6 +15,7 @@ env/
 # Agent output and personal files
 output/
 memory.db
+memory/
 *.sqlite
 my_resume.pdf
 

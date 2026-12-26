@@ -14,7 +14,7 @@ AgentForge.JT is a step-by-step project series from [JT Dev](https://jayanttripa
 | 02 | Your first AI agent in Python (OpenAI or free with Ollama) | [`part-02`](part-02) | [Read Part 2](https://jayanttripathy.com/first-ai-agent-python-openai-agents-sdk/) |
 | 03 | Giving the agent tools (fetch a job, read your resume PDF, save a report) | [`part-03`](part-03) | [Read Part 3](https://jayanttripathy.com/ai-agent-tools-python-openai-agents-sdk/) |
 | 04 | Structured output with Pydantic (typed JobMatch, proof checked in code, cover letter) | [`part-04`](part-04) | [Read Part 4](https://jayanttripathy.com/structured-output-python-ai-agent-pydantic/) |
-| 05 | Guardrails & memory | `part-05` | Coming soon |
+| 05 | Guardrails & memory (input, tool and output guardrails, prompt-injection block, SQLite job memory) | [`part-05`](part-05) | [Read Part 5](https://jayanttripathy.com/ai-agent-guardrails-memory-python/) |
 | 06 | Run it free with a local model & add a UI | `part-06` | Coming soon |
 
 Each `part-XX` folder holds the **complete, working code up to that part**, so you can start from any part:
